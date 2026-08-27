@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Greenden | Contact</title>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+</head>
+<body class="min-h-screen bg-white">
+	<nav class="sticky top-0 z-10 flex items-center justify-between bg-green-100 p-3 shadow-xl">
+		<a href="index.html" class="text-2xl font-bold">Greenden</a>
+		<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-6 w-6 md:hidden">
+			<path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+		</svg>
+		<ul class="hidden gap-5 text-gray-600 md:flex">
+			<li><a class="hover:text-black hover:underline" href="index.html">Home</a></li>
+			<li><a class="hover:text-black hover:underline" href="product.html">Product</a></li>
+			<li><a class="font-semibold text-black underline" href="contact.html">Contact</a></li>
+		</ul>
+	</nav>
+
+	<header class="bg-green-100 px-4 py-12 text-center md:px-10 md:py-16">
+		<p class="mb-3">We are here to help your plants grow</p>
+		<h1 class="mb-4 text-4xl font-bold">Contact Greenden</h1>
+		<p class="mx-auto max-w-2xl">Have a question about a plant, delivery, or caring for your new green friend? Send us a message and our team will get back to you.</p>
+	</header>
+
+	<main class="mx-auto grid max-w-6xl gap-10 p-4 md:grid-cols-2 md:p-10">
+		<section>
+			<h2 class="mb-6 text-3xl font-bold">Let's talk plants</h2>
+			<p class="mb-8 text-gray-700">Our plant enthusiasts are happy to help you choose the right plant for your home or office.</p>
+			<div class="space-y-5">
+				<div class="border border-black p-5">
+					<h3 class="mb-1 text-xl font-bold">Visit us</h3>
+					<p class="text-gray-700">24 Green Street<br>Chennai, Tamil Nadu</p>
+				</div>
+				<div class="border border-black p-5">
+					<h3 class="mb-1 text-xl font-bold">Call or email</h3>
+					<p class="text-gray-700"><a href="tel:+919876543210" class="hover:text-green-700 hover:underline">+91 98765 43210</a><br><a href="mailto:hello@greenden.example" class="hover:text-green-700 hover:underline">hello@greenden.example</a></p>
+				</div>
+				<div class="border border-black p-5">
+					<h3 class="mb-1 text-xl font-bold">Opening hours</h3>
+					<p class="text-gray-700">Monday - Saturday: 9:00 AM - 6:00 PM<br>Sunday: 10:00 AM - 4:00 PM</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="border border-black p-5 md:p-8">
+			<h2 class="mb-6 text-3xl font-bold">Send us a message</h2>
+			<form id="contactForm" class="space-y-5">
+				<div>
+					<label for="name" class="mb-2 block font-semibold">Your name</label>
+					<input id="name" name="name" type="text" required class="w-full border border-gray-400 px-4 py-3 focus:border-green-600 focus:outline-none" placeholder="Enter your name">
+				</div>
+				<div>
+					<label for="email" class="mb-2 block font-semibold">Email address</label>
+					<input id="email" name="email" type="email" required class="w-full border border-gray-400 px-4 py-3 focus:border-green-600 focus:outline-none" placeholder="you@example.com">
+				</div>
+				<div>
+					<label for="subject" class="mb-2 block font-semibold">Subject</label>
+					<select id="subject" name="subject" class="w-full border border-gray-400 bg-white px-4 py-3 focus:border-green-600 focus:outline-none">
+						<option>Plant care advice</option>
+						<option>Product question</option>
+						<option>Order support</option>
+						<option>Other</option>
+					</select>
+				</div>
+				<div>
+					<label for="message" class="mb-2 block font-semibold">Message</label>
+					<textarea id="message" name="message" rows="5" required class="w-full border border-gray-400 px-4 py-3 focus:border-green-600 focus:outline-none" placeholder="How can we help?"></textarea>
+				</div>
+				<button type="submit" class="w-full rounded bg-black px-5 py-3 font-semibold text-white hover:bg-green-700">Send message</button>
+				<p id="successMessage" class="hidden bg-green-100 p-3 text-center text-green-800">Thank you. We will get back to you soon.</p>
+			</form>
+		</section>
+	</main>
+
+	<footer class="bg-gray-800 p-4 text-center text-white">&copy; 2024 Greenden. All rights reserved.</footer>
+
+	<script>
+		document.getElementById('contactForm').addEventListener('submit', (event) => {
+			event.preventDefault();
+			document.getElementById('successMessage').classList.remove('hidden');
+			event.target.reset();
+		});
+	</script>
+</body>
+</html>

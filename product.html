@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Greenden | Products</title>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+	<style>
+		.product-image {
+			transition: transform 300ms ease, filter 300ms ease;
+		}
+		.product-image:hover {
+			transform: scale(1.05);
+			filter: brightness(1.08);
+		}
+	</style>
+</head>
+<body class="min-h-screen bg-white">
+	<nav class="sticky top-0 z-10 flex items-center justify-between bg-green-100 p-3 shadow-xl">
+		<a href="index.html" class="text-2xl font-bold">Greenden</a>
+		<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-6 w-6 md:hidden">
+			<path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+		</svg>
+		<ul class="hidden gap-5 text-gray-600 md:flex">
+			<li><a class="hover:text-black hover:underline" href="index.html">Home</a></li>
+			<li><a class="font-semibold text-black underline" href="product.html">Product</a></li>
+			<li><a class="hover:text-black hover:underline" href="contact.html">Contact</a></li>
+		</ul>
+	</nav>
+
+	<header class="bg-green-100 px-4 py-10 text-center md:px-10">
+		<p class="mb-3">We offer you a wide range of Artificial and Natural flowers</p>
+		<h1 class="mb-3 text-4xl font-bold">Our Plants</h1>
+		<p class="mx-auto max-w-2xl">Find beautiful plants for every corner of your home. Each plant is selected with care to help you create a greener interior.</p>
+	</header>
+
+	<main class="p-4 md:p-10">
+		<section class="mx-auto max-w-6xl">
+			<div class="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-center">
+				<h2 class="text-3xl font-bold">Shop all plants</h2>
+				<form id="searchForm" class="flex flex-col gap-2 sm:flex-row">
+					<label>
+						<span class="sr-only">Search plants</span>
+						<input id="search" type="search" placeholder="Search plants" class="rounded border border-gray-400 px-4 py-2 focus:border-green-600 focus:outline-none">
+					</label>
+					<label>
+						<span class="sr-only">Choose a plant category</span>
+						<select id="category" class="rounded border border-gray-400 bg-white px-4 py-2 focus:border-green-600 focus:outline-none">
+							<option value="all">All categories</option>
+							<option value="indoor">Indoor plants</option>
+							<option value="flowering">Flowering plants</option>
+							<option value="herbs">Herbs</option>
+						</select>
+					</label>
+					<button type="submit" class="rounded bg-black px-5 py-2 text-white hover:bg-green-700">Search</button>
+				</form>
+			</div>
+
+			<div id="products" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+				<article class="product rounded border border-black p-2 text-center" data-name="fiddle leaf fig" data-category="indoor">
+					<img src="./images/bestseller_1.jpg" alt="Fiddle Leaf Fig" class="product-image h-56 w-full object-cover">
+					<h3 class="mt-3 text-xl font-bold">Fiddle Leaf Fig</h3><p>Price: $49.99</p>
+					<button class="add mt-3 rounded bg-black px-4 py-2 text-white hover:bg-green-700" type="button">Add to cart</button>
+				</article>
+				<article class="product rounded border border-black p-2 text-center" data-name="snake plant" data-category="indoor">
+					<img src="./images/2.jpg" alt="Snake Plant" class="product-image h-56 w-full object-cover">
+					<h3 class="mt-3 text-xl font-bold">Snake Plant</h3><p>Price: $29.99</p>
+					<button class="add mt-3 rounded bg-black px-4 py-2 text-white hover:bg-green-700" type="button">Add to cart</button>
+				</article>
+				<article class="product rounded border border-black p-2 text-center" data-name="monstera deliciosa" data-category="indoor">
+					<img src="./images/bestseller_3.jpg" alt="Monstera Deliciosa" class="product-image h-56 w-full object-cover">
+					<h3 class="mt-3 text-xl font-bold">Monstera Deliciosa</h3><p>Price: $39.99</p>
+					<button class="add mt-3 rounded bg-black px-4 py-2 text-white hover:bg-green-700" type="button">Add to cart</button>
+				</article>
+				<article class="product rounded border border-black p-2 text-center" data-name="rose" data-category="flowering">
+					<img src="./images/bestseller_4.jpg" alt="Peace Lily" class="product-image h-56 w-full object-cover">
+					<h3 class="mt-3 text-xl font-bold">Rose</h3><p>Price: $34.99</p>
+					<button class="add mt-3 rounded bg-black px-4 py-2 text-white hover:bg-green-700" type="button">Add to cart</button>
+				</article>
+				<article class="product rounded border border-black p-2 text-center" data-name="hanging plant" data-category="indoor">
+					<img src="./images/bestseller_5.jpg" alt="Rubber Plant" class="product-image h-56 w-full object-cover">
+					<h3 class="mt-3 text-xl font-bold"> Hanging Plant</h3><p>Price: $44.99</p>
+					<button class="add mt-3 rounded bg-black px-4 py-2 text-white hover:bg-green-700" type="button">Add to cart</button>
+				</article>
+				<article class="product rounded border border-black p-2 text-center" data-name="hibiscus" data-category="flowering">
+					<img src="./images/bestseller_6.jpg" alt="Areca Palm" class="product-image h-56 w-full object-cover">
+					<h3 class="mt-3 text-xl font-bold">Hibiscus </h3><p>Price: $36.99</p>
+					<button class="add mt-3 rounded bg-black px-4 py-2 text-white hover:bg-green-700" type="button">Add to cart</button>
+				</article>
+				<article class="product rounded border border-black p-2 text-center" data-name="herbs" data-category="herbs">
+					<img src="./images/bestseller_7.jpg" alt="Jade Plant" class="product-image h-56 w-full object-cover">
+					<h3 class="mt-3 text-xl font-bold">Herbs</h3><p>Price: $24.99</p>
+					<button class="add mt-3 rounded bg-black px-4 py-2 text-white hover:bg-green-700" type="button">Add to cart</button>
+				</article>
+				<article class="product rounded border border-black p-2 text-center" data-name="lily plant" data-category="flowering">
+					<img src="./images/bestseller_8.jpg" alt="ZZ Plant" class="product-image h-56 w-full object-cover">
+					<h3 class="mt-3 text-xl font-bold">Lily Plant</h3><p>Price: $31.99</p>
+					<button class="add mt-3 rounded bg-black px-4 py-2 text-white hover:bg-green-700" type="button">Add to cart</button>
+				</article>
+			</div>
+			<p id="noResults" class="hidden py-10 text-center">No plants found.</p>
+		</section>
+	</main>
+
+	<section class="bg-green-100 p-8 text-center">
+		<h2 class="mb-2 text-2xl font-bold">Bring nature indoors</h2>
+		<p>Have questions? Our plant enthusiasts are happy to help you choose.</p>
+		<a href="mailto:hello@greenden.example" class="mt-4 inline-block rounded bg-black px-5 py-2 text-white hover:bg-green-700">Contact us</a>
+	</section>
+	<footer class="bg-gray-800 p-4 text-center text-white">&copy; 2024 Greenden. All rights reserved.</footer>
+
+	<script>
+		const search = document.getElementById('search');
+		const category = document.getElementById('category');
+		const searchForm = document.getElementById('searchForm');
+		const cards = [...document.querySelectorAll('.product')];
+		const noResults = document.getElementById('noResults');
+		function filterProducts() {
+			const term = search.value.toLowerCase().trim();
+			const visible = cards.filter((card) => {
+				const matchesName = card.dataset.name.includes(term);
+				const matchesCategory = category.value === 'all' || card.dataset.category === category.value;
+				const isVisible = matchesName && matchesCategory;
+				card.classList.toggle('hidden', !isVisible);
+				return isVisible;
+			}).length;
+			noResults.classList.toggle('hidden', visible !== 0);
+		}
+		searchForm.addEventListener('submit', (event) => {
+			event.preventDefault();
+			filterProducts();
+		});
+		category.addEventListener('change', filterProducts);
+		document.querySelectorAll('.add').forEach((button) => {
+			button.addEventListener('click', () => {
+				button.textContent = 'Added to cart';
+				window.setTimeout(() => { button.textContent = 'Add to cart'; }, 1000);
+			});
+		});
+	</script>
+</body>
+</html>
