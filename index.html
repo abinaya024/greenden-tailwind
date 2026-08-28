@@ -11,7 +11,7 @@
     <!--Responsive Navbar-->
     <nav class="bg-green-100 p-3 flex items-center justify-between shadow-xl sticky top-0 z-10">
         <h1 class="text-2x1">Greenden</h1>
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6 md:hidden" >
+                <svg id="menuicon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6 md:hidden cursor-pointer" >
   <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
 </svg>
         <ul class="flex gap-5 text-gray-600 hidden md:flex">
@@ -29,6 +29,27 @@
             </li>
         </ul>
     </nav>
+    <!--side navbar--> 
+    <section id="side-navbar" class="bg-green-100 fixed z-20 top-0 " style="width: 250px; height: 100vh; right: -250px; transition-all duration-1000;">
+        <div class="text-right p-5">
+            <p id="close-side-navbar" class="inline cursor-pointer ">X</p>
+
+        </div>
+        <ul class="flex flex-col gap-5 items-center text-gray-600">
+            <li>
+                <a class="hover:underline hover:text-black" href="#">Home</a>
+
+            </li>
+            <li>
+                <a class="hover:underline hover:text-black" href="product.html">Product</a>
+
+            </li>
+            <li>
+                <a class="hover:underline hover:text-black" href="contact.html">Contact</a>
+
+            </li>
+        </ul>
+    </section>
     <!--Header Section-->
     <section class="bg-green-100 p-4 md:p-10 flex justify-center">
         <div>
@@ -131,5 +152,6 @@
     <footer class="bg-gray-800 text-white p-4 text-center">
         <p>&copy; 2024 Greenden. All rights reserved.</p>
     </footer>
+    <script src="index.js"></script>
 </body>
 </html>

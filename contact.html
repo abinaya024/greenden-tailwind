@@ -9,7 +9,7 @@
 <body class="min-h-screen bg-white">
 	<nav class="sticky top-0 z-10 flex items-center justify-between bg-green-100 p-3 shadow-xl">
 		<a href="index.html" class="text-2xl font-bold">Greenden</a>
-		<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-6 w-6 md:hidden">
+		<svg id="menuicon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-6 w-6 md:hidden cursor-pointer">
 			<path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
 		</svg>
 		<ul class="hidden gap-5 text-gray-600 md:flex">
@@ -18,6 +18,18 @@
 			<li><a class="font-semibold text-black underline" href="contact.html">Contact</a></li>
 		</ul>
 	</nav>
+
+	<!--side navbar-->
+	<section id="side-navbar" class="bg-green-100 fixed z-20 top-0" style="width: 250px; height: 100vh; right: -250px; transition-all duration-1000;">
+		<div class="text-right p-5">
+			<p id="close-side-navbar" class="inline cursor-pointer">X</p>
+		</div>
+		<ul class="flex flex-col gap-5 items-center text-gray-600">
+			<li><a class="hover:text-black hover:underline" href="index.html">Home</a></li>
+			<li><a class="hover:text-black hover:underline" href="product.html">Product</a></li>
+			<li><a class="hover:text-black hover:underline" href="contact.html">Contact</a></li>
+		</ul>
+	</section>
 
 	<header class="bg-green-100 px-4 py-12 text-center md:px-10 md:py-16">
 		<p class="mb-3">We are here to help your plants grow</p>
@@ -77,6 +89,7 @@
 
 	<footer class="bg-gray-800 p-4 text-center text-white">&copy; 2024 Greenden. All rights reserved.</footer>
 
+	<script src="index.js"></script>
 	<script>
 		document.getElementById('contactForm').addEventListener('submit', (event) => {
 			event.preventDefault();
